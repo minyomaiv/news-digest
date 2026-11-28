@@ -1,10 +1,14 @@
 {
  "news_engineering": 20377,
- "vedomosti": 89333,
- "kommersant_nn": 19744,
- "anrbc": 19687,
- "kommersant": 120588,
+ "vedomosti": 89339,
+ "kommersant_nn": 19745,
+ "anrbc": 19693,
+ "kommersant": 120605,
  "kommersant18": 15566,
- "kommersant_volga": 24699,
- "_last_daily": "2026-11-22"
+ "kommersant_volga": 24700,
+ "_last_daily": "2026-11-22",
+ "_last_report_month_corp_finance": "2026-11",
+ "_last_report_time_corp_finance": "2026-11-29T01:57:24.969969+03:00",
+ "_last_report_month_machinery": "2026-11",
+ "_last_report_time_machinery": "2026-11-29T01:57:25.009988+03:00"
 }
